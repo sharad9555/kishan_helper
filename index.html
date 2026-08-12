@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kishan Helper | किसान सहायक</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        <div class="logo-icon">🌾</div>
+        <div>
+            <h2>Kishan<span>Helper</span></h2>
+            <small>किसान सहायक</small>
+        </div>
+    </div>
+
+    <nav id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#schemes">Yojana</a>
+        <a href="#complaint">Complaint</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-buttons">
+        <button class="login-btn" onclick="showLogin()">Login</button>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            🌱 Empowering Farmers Digitally
+        </div>
+
+        <h1>
+            Your Digital
+            <span>Helper for Every Farmer</span>
+        </h1>
+
+        <p>
+            Discover government schemes, check your eligibility,
+            and raise your farming problems — all in one simple platform.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#schemes" class="primary-btn">
+                Explore Yojana →
+            </a>
+
+            <a href="#complaint" class="secondary-btn">
+                📝 Report a Problem
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <strong>100+</strong>
+                <span>Government Schemes</span>
+            </div>
+
+            <div>
+                <strong>24/7</strong>
+                <span>Farmer Support</span>
+            </div>
+
+            <div>
+                <strong>100%</strong>
+                <span>Digital Platform</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="floating-card card-one">
+            🌾 <b>Farmer First</b>
+            <small>Simple & Easy</small>
+        </div>
+
+        <div class="farmer-circle">
+            👨‍🌾
+        </div>
+
+        <div class="sun"></div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+    <div class="section-heading">
+        <span>WHAT WE PROVIDE</span>
+        <h2>Everything a Farmer Needs</h2>
+        <p>One platform for schemes, problems and useful information.</p>
+    </div>
+
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="service-icon green">🏛️</div>
+            <h3>Government Yojana</h3>
+            <p>
+                Find government schemes and understand their
+                benefits and eligibility.
+            </p>
+            <a href="#schemes">Explore →</a>
+        </div>
+
+
+        <div class="service-card">
+            <div class="service-icon orange">📝</div>
+            <h3>Report Your Problem</h3>
+            <p>
+                Tell us about your farming or public-service
+                problem and submit a complaint.
+            </p>
+            <a href="#complaint">Submit →</a>
+        </div>
+
+
+        <div class="service-card">
+            <div class="service-icon blue">🔍</div>
+            <h3>Track Complaint</h3>
+            <p>
+                Track your complaint using your unique
+                complaint ID.
+            </p>
+            <a href="#track">Track →</a>
+        </div>
+
+
+        <div class="service-card">
+            <div class="service-icon purple">🤖</div>
+            <h3>Smart Assistance</h3>
+            <p>
+                Get personalized scheme suggestions based
+                on your farming needs.
+            </p>
+            <a href="#">Try AI →</a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCHEMES ================= -->
+
+<section class="schemes-section" id="schemes">
+
+    <div class="section-heading">
+
+        <span>GOVERNMENT YOJANA</span>
+
+        <h2>Find Schemes Made for You</h2>
+
+        <p>
+            Search government schemes and discover benefits
+            available for farmers.
+        </p>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <span>🔍</span>
+
+        <input
+            type="text"
+            id="schemeSearch"
+            placeholder="Search schemes... e.g. crop insurance"
+            onkeyup="searchSchemes()"
+        >
+
+    </div>
+
+
+    <div class="scheme-grid" id="schemeGrid">
+
+
+        <div class="scheme-card">
+
+            <div class="scheme-top">
+                <span class="scheme-icon">🌾</span>
+                <span class="verified">✓ Verified</span>
+            </div>
+
+            <h3>PM Kisan</h3>
+
+            <p>
+                Financial support for eligible farmer families
+                through government assistance.
+            </p>
+
+            <div class="scheme-info">
+                <span>👨‍🌾 Farmers</span>
+                <span>💰 Financial Support</span>
+            </div>
+
+            <button onclick="viewScheme('PM Kisan')">
+                View Details →
+            </button>
+
+        </div>
+
+
+        <div class="scheme-card">
+
+            <div class="scheme-top">
+                <span class="scheme-icon">🛡️</span>
+                <span class="verified">✓ Verified</span>
+            </div>
+
+            <h3>Crop Insurance</h3>
+
+            <p>
+                Protection against certain crop losses caused
+                by natural risks.
+            </p>
+
+            <div class="scheme-info">
+                <span>🌱 Crops</span>
+                <span>🛡️ Insurance</span>
+            </div>
+
+            <button onclick="viewScheme('Crop Insurance')">
+                View Details →
+            </button>
+
+        </div>
+
+
+        <div class="scheme-card">
+
+            <div class="scheme-top">
+                <span class="scheme-icon">💧</span>
+                <span class="verified">✓ Verified</span>
+            </div>
+
+            <h3>Irrigation Support</h3>
+
+            <p>
+                Information about government support related
+                to agricultural irrigation.
+            </p>
+
+            <div class="scheme-info">
+                <span>💧 Irrigation</span>
+                <span>🌾 Agriculture</span>
+            </div>
+
+            <button onclick="viewScheme('Irrigation Support')">
+                View Details →
+            </button>
+
+        </div>
+
+
+        <div class="scheme-card">
+
+            <div class="scheme-top">
+                <span class="scheme-icon">🚜</span>
+                <span class="verified">✓ Verified</span>
+            </div>
+
+            <h3>Farm Machinery</h3>
+
+            <p>
+                Explore information about assistance and
+                subsidies related to agricultural machinery.
+            </p>
+
+            <div class="scheme-info">
+                <span>🚜 Equipment</span>
+                <span>💰 Subsidy</span>
+            </div>
+
+            <button onclick="viewScheme('Farm Machinery')">
+                View Details →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COMPLAINT ================= -->
+
+<section class="complaint-section" id="complaint">
+
+    <div class="complaint-container">
+
+        <div class="complaint-info">
+
+            <span>FARMER SUPPORT</span>
+
+            <h2>Have a Problem?</h2>
+
+            <p>
+                Don't worry. Tell us about your problem and
+                submit it through Kishan Helper.
+            </p>
+
+            <div class="problem-list">
+
+                <div>💧 Water / Irrigation</div>
+                <div>⚡ Electricity</div>
+                <div>🌾 Crop Problem</div>
+                <div>💰 Loan / Financial</div>
+                <div>🚜 Equipment</div>
+                <div>🛒 Market / Selling</div>
+
+            </div>
+
+        </div>
+
+
+        <form class="complaint-form" onsubmit="submitComplaint(event)">
+
+            <h3>Submit Your Problem</h3>
+
+            <label>Your Name</label>
+
+            <input
+                type="text"
+                id="farmerName"
+                placeholder="Enter your name"
+                required
+            >
+
+
+            <label>Problem Category</label>
+
+            <select id="problemCategory" required>
+
+                <option value="">Select category</option>
+                <option>Water / Irrigation</option>
+                <option>Electricity</option>
+                <option>Crop Problem</option>
+                <option>Loan / Financial</option>
+                <option>Equipment</option>
+                <option>Market / Selling</option>
+                <option>Other</option>
+
+            </select>
+
+
+            <label>Problem Description</label>
+
+            <textarea
+                id="problemDescription"
+                rows="5"
+                placeholder="Explain your problem..."
+                required
+            ></textarea>
+
+
+            <label>District</label>
+
+            <input
+                type="text"
+                id="district"
+                placeholder="Enter your district"
+                required
+            >
+
+
+            <button type="submit" class="submit-btn">
+                Submit Complaint 🚀
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TRACK ================= -->
+
+<section class="track-section" id="track">
+
+    <div class="section-heading">
+
+        <span>TRACK YOUR COMPLAINT</span>
+
+        <h2>Where is My Complaint?</h2>
+
+        <p>
+            Enter your complaint ID to check its current status.
+        </p>
+
+    </div>
+
+
+    <div class="track-box">
+
+        <input
+            type="text"
+            id="complaintId"
+            placeholder="Example: KH-10025"
+        >
+
+        <button onclick="trackComplaint()">
+            Track Complaint
+        </button>
+
+    </div>
+
+    <div id="trackResult"></div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about-section" id="about">
+
+    <div>
+
+        <span>ABOUT KISHAN HELPER</span>
+
+        <h2>Technology for a Better Farming Community 🌾</h2>
+
+        <p>
+            Kishan Helper aims to make useful government
+            information easier to discover and provide a
+            simple digital platform for farmers to communicate
+            their problems.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        🌾 <strong>Kishan Helper</strong>
+    </div>
+
+    <p>
+        Made with ❤️ for India's farmers
+    </p>
+
+    <p class="copyright">
+        © 2026 Kishan Helper. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- ================= MODAL ================= -->
+
+<div class="modal" id="loginModal">
+
+    <div class="modal-content">
+
+        <button class="close-btn" onclick="closeLogin()">×</button>
+
+        <div class="modal-icon">🌾</div>
+
+        <h2>Welcome to Kishan Helper</h2>
+
+        <p>Login feature will connect with FastAPI.</p>
+
+        <input type="text" placeholder="Mobile Number">
+
+        <input type="password" placeholder="Password">
+
+        <button class="submit-btn">
+            Login
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
